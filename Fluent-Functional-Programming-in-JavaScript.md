@@ -2,6 +2,18 @@ This library is a collection of functional data types that use a fluent object-o
 
 ## Types
 
+- Either
+- Future
+- Identity
+- Option
+- Result
+- All
+- Any
+- Max
+- Min
+- Product
+- Sum
+- Pair
 - Record
 
 ### Collections
@@ -9,27 +21,6 @@ This library is a collection of functional data types that use a fluent object-o
 - List
 - Nil
 - Tuple
-
-### Monads
-
-- Either
-- Future
-- Identity
-- Option
-- Result
-
-### Monoids
-
-- All
-- Any
-- Max
-- Min
-- Product
-- Sum
-
-### Semigroups
-
-- Pair
 
 ## Utility functions
 
