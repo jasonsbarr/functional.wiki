@@ -7,6 +7,7 @@ This library is a collection of functional data types that use a fluent object-o
 - Identity
 - Option
 - Result
+- Record
 - All
 - Any
 - Max
@@ -14,7 +15,6 @@ This library is a collection of functional data types that use a fluent object-o
 - Product
 - Sum
 - Pair
-- Record
 
 ### Collections
 
