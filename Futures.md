@@ -1,0 +1,105 @@
+# The Future Type
+
+Futures are an alternative to JavaScript Promises in that they provide an object that represents an asynchronous computation. However, unlike Promises, Futures provide a monadic interface that allows complete flexibility with function composition and your Future values.
+
+## Why Futures?
+
+For more on the problems with JavaScript Promises and how a monadic interface helps to solve them, see [Broken Promises](https://avaq.medium.com/broken-promises-2ae92780f33) by Aldwin Vlasblom (author of the excellent [https://github.com/fluture-js/Fluture](Fluture.js) library).
+
+## Using Futures
+
+You can map, chain, and fold over a Future value just like you can with any Monad, just in an asynchronous fashion.
+
+You can create Futures from any value, including Promises _and_ functions that take a Node.js style callback with error and data parameters.
+
+And, like all types in this library, you can do so fluently by chaining methods as needed.
+
+Like Promises, Futures have Pending, Rejected, and Resolved states. Futures also have a Cancelled state, so you can cancel an asynchronous computation before it returns. You can register as many callback handlers as you like for each of the 3 finished states using the `listen` method.
+
+The Futures API has complete parity with that of Promises, plus some extra functional goodies.
+
+## API Overview
+
+### Creating a Future
+
+You can create an empty Future using the class constructor:
+
+```js
+const f = new Future();
+```
+
+You will probably want to use one of the shorthand functions, though.
+
+To create a Future that immediately resolves:
+
+```js
+const f = Future.of(value);
+```
+
+To create a Future that immediately rejects:
+
+```js
+const f = Future.rejected(reason);
+```
+
+Use the `future` function to create a Future and immediately register callback handlers:
+
+```js
+const f = future({
+    onCancelled: () => {}, 
+    onRejected: reason => /* handle reason */, 
+    onResolved: value => /* handle value */
+});
+```
+
+You can create a Future from a Promise:
+
+```js
+const f = Future.fromPromise(fetch("https://jsonplaceholder.typicode.com/posts/1"));
+```
+
+Or from a function that takes a Node-style callback:
+
+```js
+const fs = require("fs");
+const readFile = Future.fromCallback(fs.readFile);
+const f = readFile("path/to/file", "utf-8");
+
+// or to create the Future directly, without the intermediary function
+const f = Future.fromCallback(fs.readFile)("path/to/file", "utf-8")
+```
+
+For parity with the Promise API, you can also use `Future.resolve` (an alias for `Future.of`) and `Future.reject` (an alias for `Future.rejected`).
+
+### Instance properties and methods
+
+Note that `onCancelled` is always optional unless otherwise noted.
+
+- `state` - the current state of a Future (Pending, Cancelled, Rejected, or Resolved).
+- `listeners` - an array of objects holding callback functions for each resolution state.
+- `listen({onCancelled, onRejected, onResolved})` - registers callbacks for when the Future is completed.
+- `chain(fn)` - takes a function that returns another Future and uses that function to transform the Resolved value of the current future.
+- `map(fn)` - takes a function that transforms the Resolved value and returns a new Future.
+- `mapRejected(fn)` - same as `map`, but for the Rejected value.
+- `bimap(rejectF, resolveF)` - same as `map`, but with a transformation function for both the Rejected and Resolved values.
+- `fork({onCancelled, onRejected, onResolved})` - unwraps the Resolve or Reject value, or performs a callback on Cancelled. Can only be used on a Future that has moved past its Pending state.
+- `fold({onCancelled, onRejected, onResolved})` - same as `fork`.
+- `finalize(predicate, value)` Rejects or Resolves the Future based on executing `predicate` with `value` as its argument. Also uses `value` as the Reject or Resolve value for the Future.
+- `then(resolveF, rejectF)` - included for parity with the Promise API. Note that the order of the callbacks is reversed to maintain parity with Promises. `rejectF` is optional. Registers callbacks only; does _not_ Resolve the Future.
+- `catch(rejectF)` - included for parity with the Promise API. Registers callbacks only; does _not_ Reject the Future.
+- `promise()` - converts the Future to a Promise and returns it.
+- `toString()` - returns a string representation of the Future.
+- `inspect()` - alias for `toString`.
+
+### Static methods
+
+- `Future.of(value)` - creates a new Future and immediately Resolves it with `value`.
+- `Future.rejected(reason)` - creates a new Future and immediate Rejects it with `reason`.
+- `Future.fromPromise(promise)` - creates a new Future from a Promise.
+- `Future.fromCallback(fn)(...args)` - creates a new Future from a function that takes a Node-style callback with `error` and `data` parameters. Calling the method itself returns a function, which can either be saved for future use or immediately invoked by applying its arguments.
+- `Future.resolve(value)` - alias for `Future.of`.
+- `Future.reject(reason)` - alias for `Future.rejected`.
+- `Future.all(futuresIterable)` - takes an iterable of Futures and returns a single Future that either resolves to an iterable (of the same type as the iterable passed into the method) of the Resolved values of all Futures in the original iterable. If a single Future in the iterable is Rejected, the returned Future will also Reject. Can take either an Array or any iterable collection type provided by this library. Equivalent to `Promise.all`.
+- `Future.allSettled(futuresIterable)` - Similar to `Future.all` but puts all finalized values into the returned iterable, regardless of whether the Futures Rejected or Resolved. Equivalent to `Promise.allSettled`.
+- `Future.any(futuresIterable)` - Similar to `Future.all` but Resolves with the value of the first Future in the iterable to Resolve. If all Futures are Rejected, the returned Future will Reject with an iterable of all Reject reasons. Equivlaent to `Promise.any`.
+- `Future.race(futuresIterable)` - Takes an iterable of Futures and returns a Future that Resolves or Rejects with the value of the first Future in the iterable to either Resolve or Reject. Equivalent to `Promise.race`.
