@@ -26,6 +26,6 @@ This library is a collection of functional data types that use a fluent object-o
 
 ## Utility functions
 
-- functional helpers
-- iterable helpers
-- object helpers
+- Functional helpers
+- [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Iterable-Functions)
+- Object helpers
