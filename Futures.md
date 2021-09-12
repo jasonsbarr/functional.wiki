@@ -78,7 +78,7 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `state` - the current state of a Future (Pending, Cancelled, Rejected, or Resolved).
 - `listeners` - an array of objects holding callback functions for each resolution state.
 - `listen({onCancelled, onRejected, onResolved})` - registers callbacks for when the Future is completed.
-- `chain(fn)` - takes a function that returns another Future and uses that function to transform the Resolved value of the current future.
+- `chain(fn)` - takes a function that transforms the Resolve value and returns a new Future. Use this when you want to use `map` but need to avoid nesting your value inside multiple Futures.
 - `map(fn)` - takes a function that transforms the Resolved value and returns a new Future.
 - `mapRejected(fn)` - same as `map`, but for the Rejected value.
 - `bimap(rejectF, resolveF)` - same as `map`, but with a transformation function for both the Rejected and Resolved values.
