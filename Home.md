@@ -5,7 +5,7 @@ This library is a collection of functional data types that use a fluent object-o
 ## Types
 
 - Either
-- [https://github.com/jasonsbarr/functional/wiki/Futures](Future)
+- [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
 - Identity
 - Option
 - Result
