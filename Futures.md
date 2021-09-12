@@ -90,6 +90,11 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `promise()` - converts the Future to a Promise and returns it.
 - `toString()` - returns a string representation of the Future.
 - `inspect()` - alias for `toString`.
+- `isPending()` - check if a Future is in its Pending state.
+- `isCancelled()` - check if a Future has been cancelled.
+- `isRejected()` - check if a Future has been rejected.
+- `isResolved()` - check if a Future has been resolved.
+- `isFuture()` - always returns `true`.
 
 ### Static methods
 
@@ -103,3 +108,4 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `Future.allSettled(futuresIterable)` - Similar to `Future.all` but puts all finalized values into the returned iterable, regardless of whether the Futures Rejected or Resolved. Equivalent to `Promise.allSettled`.
 - `Future.any(futuresIterable)` - Similar to `Future.all` but Resolves with the value of the first Future in the iterable to Resolve. If all Futures are Rejected, the returned Future will Reject with an iterable of all Reject reasons. Equivlaent to `Promise.any`.
 - `Future.race(futuresIterable)` - Takes an iterable of Futures and returns a Future that Resolves or Rejects with the value of the first Future in the iterable to either Resolve or Reject. Equivalent to `Promise.race`.
+- `Future.isFuture(object)` - Tests whether an object is an instance of Future.
