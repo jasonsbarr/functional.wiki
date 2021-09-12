@@ -2,6 +2,13 @@ This library is a collection of functional data types that use a fluent object-o
 
 ## Types
 
+### Collections
+
+- List
+- Nil
+- Record
+- Tuple
+
 ### Monads
 
 - Either
