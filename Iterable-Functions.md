@@ -83,5 +83,4 @@ const double = map(x => x * 2); // will double all the numbers in an iterable
 - `union(iter1, iter2)` - returns the union of its arguments.
 - `unique(iter)` - strips out duplicate entries from an iterable.
 - `unshift(iter)` - alias for `prepend`.
-- `zip(iters)` - like `zipUnsafe`, but all values are Options because with iterables of different length you get `undefined` values.
-- `zipUnsafe(iters)` - zips a series of iterators; for example, `zip([1, 2, 3], ["a", "b", "c"])` returns `[[1, "a"], [2, "b"], [3, "c"]]`. This method is unsafe, as you may have `null` values. Use _only_ if you know all your iterables are the same length.
+- `zip(iters)` - zips a series of iterators; for example, `zip([1, 2, 3], ["a", "b", "c"])` returns `[[1, "a"], [2, "b"], [3, "c"]]`. This method is unsafe, as you may have `null` values. Use _only_ if you know all your iterables are the same length.
