@@ -18,6 +18,8 @@ const double = map(x => x * 2); // will double all the numbers in an iterable
 - `isArray(obj)` - returns `true` if object is an array.
 - `all(search, iter)` - search can be a function, RegExp, or any value (including objects). If every item in the iterable passes, returns true.
 - `any(search, iter)` - search can be a function, RegExp, or any value (including objects). If _any_ item in the iterable passes, returns true.
+- `ap(functor, iter)` - applies a function wrapped in a functor to all the items of `iter`.
+- `append(item, iter)` - adds an `item` to the end of `iter`.
 - `at(index, iter)` - returns Option, `Some` if there is a value at the index and `None` if there is not.
 - `average(iter)` - returns Option, `Some` containing the average value of an iterable full of numbers and `None` if the iterable is empty.
 - `chain(fn, iter)` - flattens an iterable, then maps its elements according to `fn`.
