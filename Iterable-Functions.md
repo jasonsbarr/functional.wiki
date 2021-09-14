@@ -21,6 +21,7 @@ const double = map(x => x * 2); // will double all the numbers in an iterable
 - `ap(functor, iter)` - applies a function wrapped in a functor to all the items of `iter`.
 - `append(item, iter)` - adds an `item` to the end of `iter`.
 - `at(index, iter)` - returns Option, `Some` if there is a value at the index and `None` if there is not.
+- `atUnsafe(index, iter)` - like `at`, but unwraps the value from the Option. May return a null or undefined value.
 - `average(iter)` - returns Option, `Some` containing the average value of an iterable full of numbers and `None` if the iterable is empty.
 - `chain(fn, iter)` - flattens an iterable, then maps its elements according to `fn`.
 - `compact(iter)` - removes all `null`, `undefined`, and `NaN` values from an iterable.
