@@ -52,6 +52,7 @@ const double = map(x => x * 2); // will double all the numbers in an iterable
 - `isEmpty(iter)` - returns true if an iterator contains no values.
 - `isEqual(iter1, iter2)` - returns `true` if both iterables contain the same values. Checks objects by value (deep equality), not by reference.
 - `join(sep, iter)` - joins all the values in an iterator into a string, calling `toString` on each element, separating elements by `sep`.
+- `keys(iter)` - returns the keys of an iterable
 - `last(iter)` - returns an Option, `Some` of the last value in an iterator or `None` if it is empty.
 - `length(iter)` - returns the length of an iterator.
 - `map(fn, iter)` - returns a new iterator of the same type with values mapped from the original using `fn`.
@@ -87,4 +88,5 @@ const double = map(x => x * 2); // will double all the numbers in an iterable
 - `unique(iter)` - strips out duplicate entries from an iterable.
 - `unshift(iter)` - alias for `prepend`.
 - `update(updater, index, iter)` - uses the function `updater` to update the value of `iter` at `index`. If `index` is not in `iter` the iterable will be returned unchanged.
+- `values(iter)` - returns an array of the values of an iterable.
 - `zip(iters)` - zips a series of iterators; for example, `zip([1, 2, 3], ["a", "b", "c"])` returns `[[1, "a"], [2, "b"], [3, "c"]]`. This method is unsafe, as you may have `null` values. Use _only_ if you know all your iterables are the same length.
