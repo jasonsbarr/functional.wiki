@@ -2,6 +2,8 @@
 
 This library is a collection of functional data types that use a fluent object-oriented interface so you can chain methods to your heart's content and still take advantage of better null checking with Option, better error handling with Result, and more. There is also a growing collection of utility functions and functional helpers like pipeline, compose, and curry to help make your JavaScript more functional.
 
+I like to think of it as a functional programming library that also takes seriously the object-oriented features of JavaScript. I think it's an error to say functional programming and OOP are incompatible; it's just about using the best tools for a particular task. Hopefully this library will give you some useful tools.
+
 ## Types
 
 - Effect
