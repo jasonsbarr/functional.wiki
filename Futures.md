@@ -88,6 +88,40 @@ const func = async () => {
 }
 ```
 
+Result (wrapped in a Promise, because `async` function):
+
+```html
+<h1>Posts</h1>
+<div>
+  <h2>sunt aut facere repellat provident occaecati excepturi optio reprehenderit</h2>
+  <p>quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto</p>
+</div>
+<div>
+  <h2>qui est esse</h2>
+  <p>est rerum tempore vitae
+sequi sint nihil reprehenderit dolor beatae ea dolores neque
+fugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis
+qui aperiam non debitis possimus qui neque nisi nulla</p>
+</div>
+<div>
+  <h2>ea molestias quasi exercitationem repellat qui ipsa sit aut</h2>
+  <p>et iusto sed quo iure
+voluptatem occaecati omnis eligendi aut ad
+voluptatem doloribus vel accusantium quis pariatur
+molestiae porro eius odio et labore et velit aut</p>
+</div>
+<div>
+  <h2>eum et est occaecati</h2>
+  <p>ullam et saepe reiciendis voluptatem adipisci
+sit amet autem assumenda provident rerum culpa
+quis hic commodi nesciunt rem tenetur doloremque ipsam iure
+quis sunt voluptatem rerum illo velit</p>
+</div>
+```
+
 ### Instance properties and methods
 
 Note that `onCancelled` is always optional unless otherwise noted.
