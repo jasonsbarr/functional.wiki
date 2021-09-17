@@ -29,6 +29,10 @@ I like to think of it as a functional programming library that also takes seriou
 
 ## Utility functions
 
-- Functional helpers
+- Dict functions (functions that treat Objects like immutable Dictionaries)
+- Helper functions
 - [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Iterable-Functions)
-- Object helpers
+- Function functions (functions that transform functions)
+- Math and numeric functions
+- Object functions
+- Functions related to types and type conversions
