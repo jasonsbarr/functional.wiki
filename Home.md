@@ -36,3 +36,4 @@ I like to think of it as a functional programming library that also takes seriou
 - Math and numeric functions
 - Object functions
 - Functions related to types and type conversions
+- Predicate functions
