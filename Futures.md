@@ -18,6 +18,8 @@ Like Promises, Futures have Pending, Rejected, and Resolved states. Futures also
 
 The Futures API has complete parity with that of Promises, plus some extra functional goodies.
 
+Unlike Promises, which are eager, Futures don't actually run until you register callback handlers, so you can do transformations on the values and nothing will actually happen until you use either `listen` or `fork` to register handlers. Since Futures are asynchronous, that also means the computations won't block the main thread, so you can safely use them in data-intensive applications. Plus you can register multiple handlers for the same Future, in case you need to do something like run two separate side effects based on the same value without having those side effects interact or block the main thread.
+
 ## API Overview
 
 ### Creating a Future
