@@ -70,6 +70,8 @@ Futures can also be converted _to_ Promises, so you can use `async`/`await`.
 Example:
 
 ```js
+import axios from "axios";
+
 const func = async () => {
   return await Future.all([
     Future.fromPromise(axios.get("https://jsonplaceholder.typicode.com/posts/1")),
