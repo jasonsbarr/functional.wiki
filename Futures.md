@@ -132,11 +132,13 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `listeners` - an array of objects holding callback functions for each resolution state.
 - `listen({onCancelled, onRejected, onResolved})` - registers callbacks for when the Future is completed.
 - `chain(fn)` - takes a function that transforms the Resolve value and returns a new Future. Use this when you want to use `map` but need to avoid nesting your value inside multiple Futures.
+- `chainRejected(fn)` - like `chain`, but for a Rejected Future.
 - `map(fn)` - takes a function that transforms the Resolved value and returns a new Future.
 - `mapRejected(fn)` - same as `map`, but for the Rejected value.
 - `bimap(rejectF, resolveF)` - same as `map`, but with a transformation function for both the Rejected and Resolved values.
 - `bichain(rejectF, resolveF)` - same as `chain`, but with functions for both Rejected and Resolved Futures.
 - `ap(otherFuture)` - applies a function wrapped inside a Future to a Future's resolved value.
+- `apRejected(otherFuture)` - like `ap`, but for rejected values.
 - `alt(otherFuture)` - A chain of `alt`s will return either the first Resolved Future or the last Rejected one.
 - `fork(onRejected, onResolved[, onCancelled])` - unwraps the Resolve or Reject value, or performs a callback on Cancelled. Can only be used on a Future that has moved past its Pending state.
 - `cancel()` - Cancels the Future.
