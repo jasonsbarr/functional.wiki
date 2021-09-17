@@ -90,10 +90,7 @@ const writeFile = Future.fromCallback(fs.writeFile);
 readFile("config.json", "utf-8")
   .map(config => tryCatch(() => JSON.parse(config))
   .chain(eitherToFuture)
-  .map(json => {
-    json.port = isNil(json.port) ? 3333 : json.port;
-    return json;
-  })
+  .map(json => isNil(json.port) ? { ...json, port: 3333 } : json)
   .chain(writeFile("config-new.json", "utf-8")
   .fork(err => console.error(`Error: ${err}`), () => console.log("File written!");
 ```
