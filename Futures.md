@@ -165,3 +165,5 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `Future.any(futuresIterable)` - Similar to `Future.all` but Resolves with the value of the first Future in the iterable to Resolve. If all Futures are Rejected, the returned Future will Reject with an iterable of all Reject reasons. Equivlaent to `Promise.any`.
 - `Future.race(futuresIterable)` - Takes an iterable of Futures and returns a Future that Resolves or Rejects with the value of the first Future in the iterable to either Resolve or Reject. Equivalent to `Promise.race`.
 - `Future.isFuture(object)` - Tests whether an object is an instance of Future.
+- `Future.resolveAfter(ms, value)` - Creates a Future that resolves after `ms` milliseconds with `value`.
+- `Future.rejectAfter(ms, reason)` - Creates a Future that rejects after `ms` milliseconds with `reason`.
