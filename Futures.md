@@ -43,7 +43,11 @@ const f = Future.rejected(reason);
 Use the `future` function to create a Future and immediately register callback handlers:
 
 ```js
-const f = future(reason => /* handle rejection */, value => /* handle resolution */, () => /* optional handle cancellation */);
+const f = future(
+  reason => /* handle rejection */,
+  value => /* handle resolution */,
+  () => /* optional handle cancellation */
+);
 ```
 
 This is the same as:
