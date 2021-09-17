@@ -88,11 +88,11 @@ const readFile = Future.fromCallback(fs.readFile);
 const writeFile = Future.fromCallback(fs.writeFile);
 
 readFile("config.json", "utf-8")
-  .map(config => tryCatch(() => JSON.parse(config))
+  .map(config => tryCatch(() => JSON.parse(config)))
   .chain(eitherToFuture)
   .map(json => isNil(json.port) ? { ...json, port: 3333 } : json)
-  .chain(writeFile("config-new.json", "utf-8")
-  .fork(err => console.error(`Error: ${err}`), () => console.log("File written!");
+  .chain(writeFile("config-new.json", "utf-8"))
+  .fork(err => console.error(`Error: ${err}`), () => console.log("File written!"));
 ```
 
 Or to create the Future directly, without the intermediary function:
