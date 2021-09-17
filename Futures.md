@@ -93,7 +93,8 @@ readFile("config.json", "utf-8")
   .map(json => {
     json.port = isNil(json.port) ? 3333 : json.port;
     return json;
-  }).chain(writeFile("config-new.json", "utf-8")
+  })
+  .chain(writeFile("config-new.json", "utf-8")
   .fork(err => console.error(`Error: ${err}`), () => console.log("File written!");
 ```
 
