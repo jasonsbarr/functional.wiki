@@ -22,13 +22,11 @@ The Futures API has complete parity with that of Promises, plus some extra funct
 
 ### Creating a Future
 
-You can create an empty Future using the class constructor:
+You can create an empty Future using the function constructor:
 
 ```js
-const f = new Future();
+const f = Future();
 ```
-
-You will probably want to use one of the shorthand functions, though.
 
 To create a Future that immediately resolves:
 
@@ -45,11 +43,7 @@ const f = Future.rejected(reason);
 Use the `future` function to create a Future and immediately register callback handlers:
 
 ```js
-const f = future({
-    onCancelled: () => {}, 
-    onRejected: reason => /* handle reason */, 
-    onResolved: value => /* handle value */
-});
+const f = future(rejectF, resolveF[, cancelF]);
 ```
 
 You can create a Future from a Promise:
@@ -71,6 +65,29 @@ const f = Future.fromCallback(fs.readFile)("path/to/file", "utf-8")
 
 For parity with the Promise API, you can also use `Future.resolve` (an alias for `Future.of`) and `Future.reject` (an alias for `Future.rejected`).
 
+Futures can also be converted _to_ Promises, so you can use `async`/`await`.
+
+Example:
+
+```js
+const func = async () => {
+  return await Future.all([
+    Future.fromPromise(axios.get("https://jsonplaceholder.typicode.com/posts/1")),
+    Future.fromPromise(axios.get("https://jsonplaceholder.typicode.com/posts/2")),
+    Future.fromPromise(axios.get("https://jsonplaceholder.typicode.com/posts/3")),
+    Future.fromPromise(axios.get("https://jsonplaceholder.typicode.com/posts/4")),
+  ])
+  .map(value => value.map(res => res.data))
+  .map(data => data.map(post => `
+<div>
+  <h2>${post.title}</h2>
+  <p>${post.body}</p>
+</div>`))
+  .map(posts => posts.reduce((htmlStr, html) => htmlStr + html, "<h1>Posts</h1>"))
+  .promise();
+}
+```
+
 ### Instance properties and methods
 
 Note that `onCancelled` is always optional unless otherwise noted.
@@ -82,8 +99,7 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `map(fn)` - takes a function that transforms the Resolved value and returns a new Future.
 - `mapRejected(fn)` - same as `map`, but for the Rejected value.
 - `bimap(rejectF, resolveF)` - same as `map`, but with a transformation function for both the Rejected and Resolved values.
-- `fork({onCancelled, onRejected, onResolved})` - unwraps the Resolve or Reject value, or performs a callback on Cancelled. Can only be used on a Future that has moved past its Pending state.
-- `fold({onCancelled, onRejected, onResolved})` - same as `fork`.
+- `fork(onRejected, onResolved[, onCancelled])` - unwraps the Resolve or Reject value, or performs a callback on Cancelled. Can only be used on a Future that has moved past its Pending state.
 - `finalize(predicate, value[, reason])` Rejects or Resolves the Future based on executing `predicate` with `value` as its argument. Also uses `value` as the Resolve value. Optional `reason` may be supplied for Rejection, otherwise the Reject reason will be `value`.
 - `then(resolveF, rejectF)` - included for parity with the Promise API. Note that the order of the callbacks is reversed to maintain parity with Promises. `rejectF` is optional. Registers callbacks only; does _not_ Resolve the Future.
 - `catch(rejectF)` - included for parity with the Promise API. Registers callbacks only; does _not_ Reject the Future.
@@ -101,7 +117,7 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `Future.of(value)` - creates a new Future and immediately Resolves it with `value`.
 - `Future.rejected(reason)` - creates a new Future and immediate Rejects it with `reason`.
 - `Future.fromPromise(promise)` - creates a new Future from a Promise.
-- `Future.fromCallback(fn)(...args)` - creates a new Future from a function that takes a Node-style callback with `error` and `data` parameters. Calling the method itself returns a function, which can either be saved for future use or immediately invoked by applying its arguments.
+- `Future.fromCallback(fn)(...args)` - (curried) creates a new Future from a function that takes a Node-style callback with `error` and `data` parameters. Calling the method itself returns a function, which can either be saved for future use or immediately invoked by applying its arguments.
 - `Future.resolve(value)` - alias for `Future.of`.
 - `Future.reject(reason)` - alias for `Future.rejected`.
 - `Future.all(futuresIterable)` - takes an iterable of Futures and returns a single Future that either resolves to an iterable (of the same type as the iterable passed into the method) of the Resolved values of all Futures in the original iterable. If a single Future in the iterable is Rejected, the returned Future will also Reject. Can take either an Array or any iterable collection type provided by this library. Equivalent to `Promise.all`.
