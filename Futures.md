@@ -43,7 +43,23 @@ const f = Future.rejected(reason);
 Use the `future` function to create a Future and immediately register callback handlers:
 
 ```js
-const f = future(rejectF, resolveF[, cancelF]);
+const f = future(reason => /* handle rejection */, value => /* handle resolution */, () => /* optional handle cancellation */);
+```
+
+This is the same as:
+
+```js
+const f = Future.listen({
+  onCancelled: () => {},
+  onRejected: reason => {},
+  onResolved: value => {}
+});
+```
+
+or:
+
+```js
+const f = Future().fork(rejectF, resolveF, cancelF);
 ```
 
 You can create a Future from a Promise:
