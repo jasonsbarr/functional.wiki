@@ -137,6 +137,9 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `bimap(rejectF, resolveF)` - same as `map`, but with a transformation function for both the Rejected and Resolved values.
 - `ap(otherFuture)` - applies a function wrapped inside a Future to a Future's resolved value.
 - `fork(onRejected, onResolved[, onCancelled])` - unwraps the Resolve or Reject value, or performs a callback on Cancelled. Can only be used on a Future that has moved past its Pending state.
+- `cancel()` - Cancels the Future.
+- `resolve(value)` - Resolves the Future with `value`.
+- `reject(reason)` - Rejects the Future with `reason`.
 - `finalize(predicate, value[, reason])` Rejects or Resolves the Future based on executing `predicate` with `value` as its argument. Also uses `value` as the Resolve value. Optional `reason` may be supplied for Rejection, otherwise the Reject reason will be `value`.
 - `then(resolveF, rejectF)` - included for parity with the Promise API. Note that the order of the callbacks is reversed to maintain parity with Promises. `rejectF` is optional. Registers callbacks only; does _not_ Resolve the Future.
 - `catch(rejectF)` - included for parity with the Promise API. Registers callbacks only; does _not_ Reject the Future.
