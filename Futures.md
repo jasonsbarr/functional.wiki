@@ -129,7 +129,7 @@ const func = async () => {
 }
 ```
 
-Result (wrapped in a Promise, because `async` function, but you could use `innerHTML` in your `then` callback to set it as content, for example):
+Result (wrapped in a Promise, because `async` function):
 
 ```html
 <h1>Posts</h1>
