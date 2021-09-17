@@ -77,12 +77,31 @@ const f = Future.fromPromise(fetch("https://jsonplaceholder.typicode.com/posts/1
 Or from a function that takes a Node-style callback:
 
 ```js
-const fs = require("fs");
-const readFile = Future.fromCallback(fs.readFile);
-const f = readFile("path/to/file", "utf-8");
+// this example shows off several functions from the library
+import fs from "fs";
+import { Future } from "@jasonsbarr/functional/types/Future.js";
+import { tryCatch } from "@jasonsbarr/functional/types/Result.js";
+import { eitherToFuture } from "@jasonsbarr/functional/functions/type/eitherToFuture.js";
+import { isNil } from "@jasonsbarr/functional/functions/predicates/isNil.js";
 
-// or to create the Future directly, without the intermediary function
+const readFile = Future.fromCallback(fs.readFile);
+const writeFile = Future.fromCallback(fs.writeFile);
+
+readFile("config.json", "utf-8")
+  .map(config => tryCatch(() => JSON.parse(config))
+  .chain(eitherToFuture)
+  .map(json => {
+    json.port = isNil(json.port) ? 3333 : json.port;
+    return json;
+  }).chain(writeFile("config-new.json", "utf-8")
+  .fork(err => console.error(`Error: ${err}`), () => console.log("File written!");
+```
+
+Or to create the Future directly, without the intermediary function:
+
+```js
 const f = Future.fromCallback(fs.readFile)("path/to/file", "utf-8")
+// ... etc.
 ```
 
 For parity with the Promise API, you can also use `Future.resolve` (an alias for `Future.of`) and `Future.reject` (an alias for `Future.rejected`).
