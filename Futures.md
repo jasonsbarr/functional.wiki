@@ -176,6 +176,7 @@ Note that `onCancelled` is always optional unless otherwise noted.
 - `mapRejected(fn)` - same as `map`, but for the Rejected value.
 - `bimap(rejectF, resolveF)` - same as `map`, but with a transformation function for both the Rejected and Resolved values.
 - `bichain(rejectF, resolveF)` - same as `chain`, but with functions for both Rejected and Resolved Futures.
+- `swap(rejToRes, resToRej)` - maps a Resolved value to a Rejection, and vice-versa.
 - `ap(otherFuture)` - applies a function wrapped inside a Future to a Future's resolved value.
 - `apRejected(otherFuture)` - like `ap`, but for rejected values.
 - `alt(otherFuture)` - A chain of `alt`s will return either the first Resolved Future or the last Rejected one.
