@@ -33,7 +33,9 @@ I like to think of it as a functional programming library that also takes seriou
 - Helper functions
 - [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Iterable-Functions)
 - Function functions (functions that transform functions)
-- Math and numeric functions
+- Math and functions
+- Number functions
 - Object functions
-- Functions related to types and type conversions
 - Predicate functions
+- String functions
+- Functions related to types and type conversions
