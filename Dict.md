@@ -29,6 +29,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `exclude(pred)` - alias for `reject`
 - `filter(pred)`
 - `filterKeys(pred)`
+- `forEach(fn)` - alias for `eachWithKey`
 - `get(key)` - returns Option
 - `getWithDefault(key, defaultValue)`
 - `has(key)`
