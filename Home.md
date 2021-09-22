@@ -22,6 +22,8 @@ I like to think of it as a functional programming library that also takes seriou
 - All
 - Any
 - Assign
+- First,
+- Last
 - Max
 - Min
 - Product
