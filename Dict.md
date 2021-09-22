@@ -1,0 +1,47 @@
+`Dict` is an immutable Dictionary type, meant to contain keys and values each of a single type. Like all JavaScript objects, keys can only be strings or symbols. Values can be any type, but again for the ability to use methods like `map` it's beneficial for all values to be of the same type.
+
+## Constructors
+
+`Dict` takes a sequence of keys and values and can be any type that can be iterated as `[key, value]`. This includes an array of pairs and a Map.
+`Dict.of` takes an object and converts it to a Dict.
+
+## Constructor Methods
+
+- `Dict.isDict()`
+
+## Instance Methods
+
+Dicts are immutable. Any method that changes data returns a new Dict.
+
+- `clear()`
+- `concat(other)`
+- `clone()` - creates a deep clone, including the prototype
+- `copy()` - creates a shallow copy that holds references to object values
+- `delete(key)`
+- `each(fn)`
+- `eachWithKey(fn)`
+- `entries()`
+- `equals(other)`
+- `get(key)` - returns Option
+- `getWithDefault(key, defaultValue)`
+- `has(key)`
+- `hash()`
+- `hashEquals()`
+- `index(value)`
+- `inspect()`
+- `keys()`
+- `map(fn)`
+- `mapEntries(fn)`
+- `mapKeys(fn)`
+- `mapWithKey(fn)`
+- `merge(...others)`
+- `set(key, value)`
+- `toJSON()`
+- `toMap()`
+- `toObject()`
+- `toQueryString()`
+- `toString()`
+- `unset(key)`
+- `update(key, updater)` - `updater` is a function used to calculate the new value of `key`
+- `values()`
+- `valueOf()` - returns an object with the Dict's keys and values
