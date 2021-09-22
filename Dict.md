@@ -20,6 +20,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `size` - the number of keys a Dict contains
 - `all(search)` - `search` can be a function, a RegExp, or any value (including an object)
 - `any(search)` - `search` can be a function, a RegExp, or any value (including an object)
+- `append(item)` - `item` can be a single-item object or Map, or an array pair [key, value]
 - `clear()`
 - `concat(other)`
 - `clone()` - creates a deep clone, including the prototype
