@@ -32,7 +32,7 @@ I like to think of it as a functional programming library that also takes seriou
 - Nil (basically a Left type for List that implements the exact same interface but (mostly) returns values that are safe to work with)
 - Tuple
 
-## Utility functions
+## Functions
 
 The goal is to eventually replicate all native JavaScript object methods with a functional (and curried) interface. There are also many other useful functions here.
 
@@ -40,7 +40,7 @@ The goal is to eventually replicate all native JavaScript object methods with a 
 - [Helper functions](https://github.com/jasonsbarr/functional/wiki/Functions---Helper)
 - [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Functions---Iterable)
 - [Function functions](https://github.com/jasonsbarr/functional/wiki/Functions---Lambda) (functions that transform functions)
-- Math functions
+- [Math functions](https://github.com/jasonsbarr/functional/wiki/Functions---Math)
 - Number functions
 - Object functions
 - Predicate functions
