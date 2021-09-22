@@ -45,4 +45,4 @@ The goal is to eventually replicate all native JavaScript object methods with a 
 - [Object functions](https://github.com/jasonsbarr/functional/wiki/Functions---Object)
 - [Predicate functions](https://github.com/jasonsbarr/functional/wiki/Functions---Predicate)
 - [String functions](https://github.com/jasonsbarr/functional/wiki/Functions---String)
-- Type functions
+- [Type functions](https://github.com/jasonsbarr/functional/wiki/Functions---Type)
