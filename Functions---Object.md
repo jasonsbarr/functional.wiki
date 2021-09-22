@@ -33,3 +33,4 @@ A functional, curried interface to the JavaScript `Object` type, plus additional
 - `symbols` - functional `Object.getOwnPropertySymbols`
 - `toString`
 - `valueOf`
+- `values`
