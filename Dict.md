@@ -51,7 +51,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `toObject()`
 - `toQueryString()`
 - `toString()`
-- `unset(key)`
+- `unset(key)` - alias for `delete`
 - `update(key, updater)` - `updater` is a function used to calculate the new value of `key`
 - `values()`
 - `valueOf()` - returns an object with the Dict's keys and values
