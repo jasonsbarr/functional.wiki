@@ -32,4 +32,6 @@ You'll never have to write another `try`/`catch` again; just use the `tryCatch` 
 - `concat(other)`
 - `ap(other)` - lifts a function held inside a `Result` and applies it to an argument also held in a `Result`
 - `alt(other)` - a chain of `alt`s returns the first `Ok` or the last `Err`
+- `bimap(errFunc, okFunc)`
+- `bichain(errFunc, okFunc)`
 - `toString()`
