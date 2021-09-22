@@ -52,6 +52,7 @@ Note that no records are mutated by any of these methods; the result of methods 
 - `set(key, value)` - note: only works with predefined keys or, when using the `record` function, keys that are already created
 - `toJSON()`
 - `toObject()`
+- `toQueryString()`
 - `toString()`
 - `update(key, updater)` - updater is a function used to compute the updated value
 - `values()`
