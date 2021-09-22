@@ -13,7 +13,7 @@ I like to think of it as a functional programming library that also takes seriou
 - [Option](https://github.com/jasonsbarr/functional/wiki/Option)
 - [Range](https://github.com/jasonsbarr/functional/wiki/Range)
 - [Result](https://github.com/jasonsbarr/functional/wiki/Result)
-- Record
+- [Record](https://github.com/jasonsbarr/functional/wiki/Records)
 - All
 - Any
 - Max
