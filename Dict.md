@@ -60,7 +60,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `mapKeys(fn)`
 - `merge(...others)`
 - `reduce(fn, initial)` - `fn` takes 3 parameters: the accumulator, the value of the current item, and the key of the current item
-- `reduceRight(fn, initial)`
+- `reduceRight(fn, initial)` - `fn` takes same parameters as `reduce`
 - `reject(pred)`
 - `reverse()`
 - `set(key, value)`
