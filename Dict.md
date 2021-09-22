@@ -19,8 +19,8 @@ Iterating over a `Dict`'s keys will always happen in insertion order, as per the
 Dicts are immutable. Any method that changes data returns a new Dict.
 
 - `size` - the number of keys a Dict contains
-- `all(search)` - `search` can be a function, a RegExp, or any value (including an object)
-- `any(search)` - `search` can be a function, a RegExp, or any value (including an object)
+- `all(search)` - `search` can be a function, a RegExp, or any value (including an object); returns true if all items satisfy `search`
+- `any(search)` - `search` can be a function, a RegExp, or any value (including an object); returns true if any items satisfy `search`
 - `ap(dict)` - applies functions in another Dict to items in the current Dict
 - `append(item)` - `item` can be a single-item object or Map, or an array pair [key, value]
 - `chain(fn)` - combines `flatten` and `map`
@@ -61,6 +61,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `mapEntries(fn)`
 - `mapKeys(fn)`
 - `merge(...others)`
+- `none(search)` - `search` can be a function, a RegExp, or any value (including an object); returns `true` if _no_ items satisfy `search`
 - `reduce(fn, initial)` - `fn` takes 3 parameters: the accumulator, the value of the current item, and the key of the current item
 - `reduceRight(fn, initial)` - `fn` takes same parameters as `reduce`
 - `reject(pred)`
