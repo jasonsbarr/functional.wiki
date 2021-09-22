@@ -1,0 +1,1 @@
+A functional, curried interface to the JavaScript `Math` object, plus some additional math-related functions.
