@@ -48,3 +48,15 @@ The goal is to eventually replicate all native JavaScript object methods with a 
 - [Predicate functions](https://github.com/jasonsbarr/functional/wiki/Functions---Predicate)
 - [String functions](https://github.com/jasonsbarr/functional/wiki/Functions---String)
 - [Type functions](https://github.com/jasonsbarr/functional/wiki/Functions---Type)
+
+## Usage
+
+Currently, installing the library requires cloning this repo. Eventually I will publish it as an NPM package, but we're not there yet.
+
+All functions and types are individually exported, so import directly from the source, e.g.
+
+```js
+import { Option } from "src/types/Option";
+import { bigint } from "src/functions/numbers/bigint";
+// and so on
+```
