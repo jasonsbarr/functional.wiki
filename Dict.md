@@ -21,6 +21,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `all(search)` - `search` can be a function, a RegExp, or any value (including an object)
 - `any(search)` - `search` can be a function, a RegExp, or any value (including an object)
 - `append(item)` - `item` can be a single-item object or Map, or an array pair [key, value]
+- `chain(fn)` - combines `flatten` and `map`
 - `clear()`
 - `compact()` - removes items with a `null` or `undefined` value
 - `concat(other)`
@@ -35,6 +36,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `filter(pred)`
 - `filterKeys(pred)`
 - `first()` - returns the value of the first key in insertion order
+- `flatMap(fn)` - alias for `chain`
 - `flatten(level)` - flattens Dicts inside a Dict up to `level` number of nested Dicts; `level` defaults to `Infinity`
 - `forEach(fn)` - alias for `eachWithKey`
 - `get(key)` - returns Option
