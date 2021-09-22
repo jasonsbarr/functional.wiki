@@ -6,6 +6,7 @@ I like to think of it as a functional programming library that also takes seriou
 
 ## Types
 
+- Dict - immutable Dictionary type, meant for all values to be of the same type
 - [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
 - [Either](https://github.com/jasonsbarr/functional/wiki/Either)
 - [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
@@ -14,6 +15,9 @@ I like to think of it as a functional programming library that also takes seriou
 - [Range](https://github.com/jasonsbarr/functional/wiki/Range)
 - [Result](https://github.com/jasonsbarr/functional/wiki/Result)
 - [Record](https://github.com/jasonsbarr/functional/wiki/Records)
+
+### Monoids
+
 - All
 - Any
 - Max
@@ -30,11 +34,13 @@ I like to think of it as a functional programming library that also takes seriou
 
 ## Utility functions
 
+The goal is to eventually replicate all native JavaScript object methods with a functional (and curried) interface. There are also many other useful functions here.
+
 - Dict functions (functions that treat Objects like immutable Dictionaries)
 - Helper functions
 - [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Iterable-Functions)
 - Function functions (functions that transform functions)
-- Math and functions
+- Math functions
 - Number functions
 - Object functions
 - Predicate functions
