@@ -2,6 +2,8 @@
 
 Iterating over a `Dict`'s keys will always happen in insertion order, as per the ES2015 spec for objects.
 
+Dicts are iterable, so you can use them with a `for...of` loop.
+
 ## Constructors
 
 `Dict` takes a sequence of keys and values and can be any type that can be iterated as `[key, value]`. This includes an array of pairs and a Map.
