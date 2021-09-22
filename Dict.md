@@ -21,6 +21,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `size` - the number of keys a Dict contains
 - `all(search)` - `search` can be a function, a RegExp, or any value (including an object)
 - `any(search)` - `search` can be a function, a RegExp, or any value (including an object)
+- `ap(dict)` - applies functions in another Dict to items in the current Dict
 - `append(item)` - `item` can be a single-item object or Map, or an array pair [key, value]
 - `chain(fn)` - combines `flatten` and `map`
 - `clear()` - returns a Dict with all the same keys, all values set to `undefined`
@@ -69,6 +70,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `toObject()`
 - `toQueryString()`
 - `toString()`
+- `traverse(point, fn)` - swaps a Dict full of an applicative functor type to an instance of the applicative functor holding a Dict - `point` is the constructor for the functor and `fn` constructs the values to be held by the Dict
 - `unset(key)` - alias for `delete`
 - `update(key, updater)` - `updater` is a function used to calculate the new value of `key`
 - `values()`
