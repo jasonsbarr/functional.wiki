@@ -1,0 +1,1 @@
+A set of functions that treat objects like immutable dictionaries.
