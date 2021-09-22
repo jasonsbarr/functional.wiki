@@ -9,7 +9,7 @@ I like to think of it as a functional programming library that also takes seriou
 - [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
 - [Either](https://github.com/jasonsbarr/functional/wiki/Either)
 - [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
-- Identity
+- [Identity](https://github.com/jasonsbarr/functional/wiki/Identity)
 - Option
 - Range
 - Result
