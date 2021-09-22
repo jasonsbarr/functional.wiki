@@ -1,0 +1,1 @@
+Type that allows you to handle `null`, `undefined`, and `NaN` values without having to use a bunch of imperative code to check for them. The `Some` variant holds the value of a computation, whereas `None` handles the `null`, `undefined`, and `NaN` cases.
