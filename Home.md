@@ -28,6 +28,7 @@ I like to think of it as a functional programming library that also takes seriou
 
 ### Collections
 
+- The [collection interface](https://github.com/jasonsbarr/functional/wiki/Collection-Interface)
 - [List](https://github.com/jasonsbarr/functional/wiki/List)
 - [Nil](https://github.com/jasonsbarr/functional/wiki/Nil)
 - [Tuple](https://github.com/jasonsbarr/functional/wiki/Tuple)
