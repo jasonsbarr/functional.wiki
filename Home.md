@@ -30,7 +30,7 @@ I like to think of it as a functional programming library that also takes seriou
 
 - List
 - Nil (basically a Left type for List that implements the exact same interface but (mostly) returns values that are safe to work with)
-- Tuple
+- [Tuple](https://github.com/jasonsbarr/functional/wiki/Tuple)
 
 ## Functions
 
