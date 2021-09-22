@@ -37,6 +37,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `mapKeys(fn)`
 - `mapWithKey(fn)`
 - `merge(...others)`
+- `reverse()`
 - `set(key, value)`
 - `toJSON()`
 - `toMap()`
