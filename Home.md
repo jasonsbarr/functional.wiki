@@ -11,7 +11,7 @@ I like to think of it as a functional programming library that also takes seriou
 - [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
 - [Identity](https://github.com/jasonsbarr/functional/wiki/Identity)
 - [Option](https://github.com/jasonsbarr/functional/wiki/Option)
-- Range
+- [Range](https://github.com/jasonsbarr/functional/wiki/Range)
 - Result
 - Record
 - All
