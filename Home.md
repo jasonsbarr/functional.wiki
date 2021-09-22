@@ -6,7 +6,7 @@ I like to think of it as a functional programming library that also takes seriou
 
 ## Types
 
-- Effect
+- [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
 - Either
 - [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
 - Identity
