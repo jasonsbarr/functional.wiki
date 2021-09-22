@@ -6,29 +6,26 @@ I like to think of it as a functional programming library that also takes seriou
 
 ## Types
 
-- [Dict](https://github.com/jasonsbarr/functional/wiki/Dict) - immutable Dictionary type, meant for all values to be of the same type
-- [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
-- [Either](https://github.com/jasonsbarr/functional/wiki/Either)
-- [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
-- [Identity](https://github.com/jasonsbarr/functional/wiki/Identity)
-- [Option](https://github.com/jasonsbarr/functional/wiki/Option)
-- [Range](https://github.com/jasonsbarr/functional/wiki/Range)
-- [Record](https://github.com/jasonsbarr/functional/wiki/Records)
-- [Result](https://github.com/jasonsbarr/functional/wiki/Result)
-
-
-### Monoids
-
 - All
 - Any
 - Assign
-- First,
+- [Dict](https://github.com/jasonsbarr/functional/wiki/Dict) - immutable Dictionary type, meant for all values to be of the same type
+- [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
+- [Either](https://github.com/jasonsbarr/functional/wiki/Either)
+- Endo
+- First
+- [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
+- [Identity](https://github.com/jasonsbarr/functional/wiki/Identity)
 - Last
 - Max
 - Min
-- Product
-- Sum
+- [Option](https://github.com/jasonsbarr/functional/wiki/Option)
 - Pair
+- Product
+- [Range](https://github.com/jasonsbarr/functional/wiki/Range)
+- [Record](https://github.com/jasonsbarr/functional/wiki/Records)
+- [Result](https://github.com/jasonsbarr/functional/wiki/Result)
+- Sum
 
 ### Collections
 
