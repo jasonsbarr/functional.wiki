@@ -29,7 +29,7 @@ I like to think of it as a functional programming library that also takes seriou
 ### Collections
 
 - [List](https://github.com/jasonsbarr/functional/wiki/List)
-- Nil
+- [Nil](https://github.com/jasonsbarr/functional/wiki/Nil)
 - [Tuple](https://github.com/jasonsbarr/functional/wiki/Tuple)
 
 ## Functions
