@@ -1,5 +1,10 @@
 Monadic type for computations that can go one of two ways: `Right` for the "happy path" when things go as planned, and `Left` for the "sad path" when they don't.
 
+## Constructors
+
+- `Right(x)` - creates a `Right` wrapping `x`
+- `Left(x)` - creates a `Left` wrapping `x`
+
 ## Type Representative Methods
 
 - `Either.of(x)` - returns a `Right` of `x`
