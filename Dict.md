@@ -72,7 +72,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `removeByValue(value)` - remove entry or entries with specified `value`, which can be any value including an object
 - `set(key, value)`
 - `sequence(point)` - like `traverse`, but with the identity function as the function argument
-- `sort({ key, fn, reverse })` - sorts a Dict by its values; don't provide both `key` and `fn` as `fn` will take precedence
+- `sort({ key, fn, reverse })` - sorts a Dict by its values; don't provide both `key` and `fn` as `fn` will take precedence; will properly sort numbers, strings, and booleans unlike the regular JavaScript Array sort, which sorts everything by its lexicographical order
 - `toJSON()`
 - `toMap()`
 - `toObject()`
