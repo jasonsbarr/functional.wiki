@@ -10,7 +10,7 @@ I like to think of it as a functional programming library that also takes seriou
 - [Either](https://github.com/jasonsbarr/functional/wiki/Either)
 - [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
 - [Identity](https://github.com/jasonsbarr/functional/wiki/Identity)
-- Option
+- [Option](https://github.com/jasonsbarr/functional/wiki/Option)
 - Range
 - Result
 - Record
