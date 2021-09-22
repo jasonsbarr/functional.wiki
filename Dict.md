@@ -1,5 +1,7 @@
 `Dict` is an immutable Dictionary type, meant to contain keys and values each of a single type. Like all JavaScript objects, keys can only be strings or symbols. Values can be any type, but again for the ability to use methods like `map` it's beneficial for all values to be of the same type.
 
+Iterating over a `Dict`'s keys will always happen in insertion order, as per the ES2015 spec for objects.
+
 ## Constructors
 
 `Dict` takes a sequence of keys and values and can be any type that can be iterated as `[key, value]`. This includes an array of pairs and a Map.
