@@ -71,6 +71,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `removeByKey(key)` - remove entry with specified `key` from the Dict
 - `removeByValue(value)` - remove entry or entries with specified `value`, which can be any value including an object
 - `set(key, value)`
+- `sequence(point)` - like `traverse`, but with the identity function as the function argument
 - `toJSON()`
 - `toMap()`
 - `toObject()`
