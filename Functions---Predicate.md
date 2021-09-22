@@ -6,6 +6,7 @@ A collection of predicate functions for interrogating types and other tasks.
 - `eq` - see if two values are equal
 - `gt` - see if the first is greater than the second
 - `gte` - see if the first is greater than or equal to the second
+- `hasNullProto`
 - `is`
 - `isApplicative`
 - `isArray`
