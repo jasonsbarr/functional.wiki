@@ -1,0 +1,3 @@
+`Result` is like `Either` or `Option`: a bifunctor that can branch in one of two ways, the "happy" (`Ok`) and "sad" (`Err`) path. Whereas `Option` is for eliminating `null` checks and `Either` can be used for any bifurcation of values, `Result` is used for declarative error handling.
+
+You'll never have to write another `try`/`catch` again; just use the `tryCatch` function and you can `map` and `chain` over the result. Or if you're handling a value that could be an error you can always use `Result.of` to lift the value into the type.
