@@ -27,6 +27,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `concat(other)`
 - `clone()` - creates a deep clone, including the prototype
 - `copy()` - creates a shallow copy that holds references to object values
+- `count(search)` - search can be either a function, RegExp, or any value (including an object)
 - `delete(key)`
 - `each(fn)`
 - `eachWithKey(fn)`
