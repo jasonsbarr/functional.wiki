@@ -28,4 +28,6 @@ Type that allows you to handle `null`, `undefined`, and `NaN` values without hav
 - `concat(other)`
 - `ap(other)` - applies a function wrapped inside an `Option` to a value also wrapped in an `Option`
 - `alt(other)` - a chain of `alt`s returns either the first `Some` or the last `None`
+- `bimap(noneFunc, someFunc)`
+- `bichain(noneFunc, someFunc)`
 - `toString()`
