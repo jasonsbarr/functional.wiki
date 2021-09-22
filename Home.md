@@ -42,7 +42,7 @@ The goal is to eventually replicate all native JavaScript object methods with a 
 - [Function functions](https://github.com/jasonsbarr/functional/wiki/Functions---Lambda) (functions that transform functions)
 - [Math functions](https://github.com/jasonsbarr/functional/wiki/Functions---Math)
 - [Number functions](https://github.com/jasonsbarr/functional/wiki/Functions---Number)
-- Object functions
+- [Object functions](https://github.com/jasonsbarr/functional/wiki/Functions---Object)
 - Predicate functions
 - String functions
 - Functions related to types and type conversions
