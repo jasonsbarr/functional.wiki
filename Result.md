@@ -10,6 +10,8 @@ You'll never have to write another `try`/`catch` again; just use the `tryCatch` 
 
 - `Result.of(x)` - `Ok(x)` if not an `Error`, `Err(x)` if it is
 - `tryCatch(fn)` - returns `Ok(fn())` if execution succeeds or `Err(fn()` if it throws an error
+- `Ok(x)` - creates an `Ok` wrapping `x`
+- `Err(x)` - creates an `Err` wrapping `x`
 
 ## Type Representative Methods
 
