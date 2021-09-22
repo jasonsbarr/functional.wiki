@@ -4,8 +4,9 @@ Built on the backbone provided by the [iterable functions](https://github.com/ja
 
 Provides complete equivalence to the JavaScript `Array` type functionality, plus a _lot_ more.
 
-## Instance Methods
+## Instance Properties and Methods
 
+- `size` - the number of items a collection contains
 - `all(search)`
 - `any(search)`
 - `ap(listOfFunctions)`
