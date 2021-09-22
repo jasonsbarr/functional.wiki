@@ -68,6 +68,8 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `reduceRight(fn, initial)` - `fn` takes same parameters as `reduce`
 - `reject(pred)`
 - `reverse()`
+- `removeByKey(key)` - remove entry with specified `key` from the Dict
+- `removeByValue(value)` - remove entry or entries with specified `value`, which can be any value including an object
 - `set(key, value)`
 - `toJSON()`
 - `toMap()`
