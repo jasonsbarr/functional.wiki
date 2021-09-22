@@ -1,0 +1,1 @@
+A collection of predicate functions for interrogating types and other tasks.
