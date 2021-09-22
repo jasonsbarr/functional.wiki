@@ -32,10 +32,10 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `forEach(fn)` - alias for `eachWithKey`
 - `get(key)` - returns Option
 - `getWithDefault(key, defaultValue)`
-- `has(key)`
+- `has(key)` - returns `true` if `key` exists in Dict
 - `hash()`
 - `hashEquals()`
-- `index(value)`
+- `index(value)` - returns `true` if `value` exists in Dict
 - `inspect()`
 - `keys()`
 - `map(fn)`
