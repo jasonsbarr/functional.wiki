@@ -37,7 +37,7 @@ I like to think of it as a functional programming library that also takes seriou
 The goal is to eventually replicate all native JavaScript object methods with a functional (and curried) interface. There are also many other useful functions here.
 
 - [Dict functions](https://github.com/jasonsbarr/functional/wiki/Functions---Dict) (functions that treat Objects like immutable Dictionaries)
-- Helper functions
+- [Helper functions](https://github.com/jasonsbarr/functional/wiki/Functions---Helper)
 - [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Functions---Iterable)
 - Function functions (functions that transform functions)
 - Math functions
