@@ -37,6 +37,9 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `exclude(pred)` - alias for `reject`
 - `filter(pred)`
 - `filterKeys(pred)`
+- `find(pred)` - returns `Some` of the value if `pred` returns true, otherwise `None`
+- `findEntry(pred)` - same as `find`, but returns `Some` of an array pair `[key, value]` or `None`
+- `findKey(pred)` - same as `find`, but returns `Some` of the key or `None`
 - `first()` - returns the value of the first key in insertion order
 - `flatMap(fn)` - alias for `chain`
 - `flatten(level)` - flattens Dicts inside a Dict up to `level` number of nested Dicts; `level` defaults to `Infinity`
