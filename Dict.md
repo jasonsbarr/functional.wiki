@@ -35,6 +35,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `filter(pred)`
 - `filterKeys(pred)`
 - `first()` - returns the value of the first key in insertion order
+- `flatten(level)` - flattens Dicts inside a Dict up to `level` number of nested Dicts; `level` defaults to `Infinity`
 - `forEach(fn)` - alias for `eachWithKey`
 - `get(key)` - returns Option
 - `getWithDefault(key, defaultValue)`
