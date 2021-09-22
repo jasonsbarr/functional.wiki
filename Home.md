@@ -41,7 +41,7 @@ The goal is to eventually replicate all native JavaScript object methods with a 
 - [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Functions---Iterable)
 - [Function functions](https://github.com/jasonsbarr/functional/wiki/Functions---Lambda) (functions that transform functions)
 - [Math functions](https://github.com/jasonsbarr/functional/wiki/Functions---Math)
-- Number functions
+- [Number functions](https://github.com/jasonsbarr/functional/wiki/Functions---Number)
 - Object functions
 - Predicate functions
 - String functions
