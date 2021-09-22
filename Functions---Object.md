@@ -1,0 +1,1 @@
+A functional, curried interface to the JavaScript `Object` type, plus additional useful functions.
