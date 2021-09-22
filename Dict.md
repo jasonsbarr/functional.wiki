@@ -51,6 +51,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `hashEquals()`
 - `index(value)` - returns `true` if `value` exists in Dict
 - `inspect()`
+- `join(sep)` - joins a Dict's values into a string using `sep`, which defaults to an empty string
 - `keys()`
 - `last()` - returns value of the last key in insertion order
 - `map(fn)`
