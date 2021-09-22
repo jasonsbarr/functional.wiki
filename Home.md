@@ -38,7 +38,7 @@ The goal is to eventually replicate all native JavaScript object methods with a 
 
 - Dict functions (functions that treat Objects like immutable Dictionaries)
 - Helper functions
-- [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Iterable-Functions)
+- [Iterable functions](https://github.com/jasonsbarr/functional/wiki/Functions---Iterable)
 - Function functions (functions that transform functions)
 - Math functions
 - Number functions
