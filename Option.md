@@ -4,9 +4,11 @@ Type that allows you to handle `null`, `undefined`, and `NaN` values without hav
 
 - `Option`
 
-## Constructor
+## Constructors
 
 - `Option.of(x)` - `None(x)` if `null`, `undefined`, or `NaN`, `Some(x)` otherwise
+- `Some(x)` - creates a `Some` wrapping `x`
+- `None(x)` - creates a `None` wrapping `x`
 
 ## Type Representative Methods
 
