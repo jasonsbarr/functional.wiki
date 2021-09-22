@@ -1,0 +1,1 @@
+Monadic type for putting values in a "box" so you can `map` and compose functionally over them.
