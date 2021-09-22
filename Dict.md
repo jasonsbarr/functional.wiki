@@ -26,6 +26,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `eachWithKey(fn)`
 - `entries()`
 - `equals(other)`
+- `filter(pred)`
 - `get(key)` - returns Option
 - `getWithDefault(key, defaultValue)`
 - `has(key)`
