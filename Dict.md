@@ -13,10 +13,11 @@ Iterating over a `Dict`'s keys will always happen in insertion order, as per the
 
 - `Dict.isDict()`
 
-## Instance Methods
+## Instance Properties and Methods
 
 Dicts are immutable. Any method that changes data returns a new Dict.
 
+- `size` - the number of keys a Dict contains
 - `clear()`
 - `concat(other)`
 - `clone()` - creates a deep clone, including the prototype
