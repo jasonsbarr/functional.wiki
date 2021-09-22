@@ -29,6 +29,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `exclude(pred)` - alias for `reject`
 - `filter(pred)`
 - `filterKeys(pred)`
+- `first()` - returns the value of the first key in insertion order
 - `forEach(fn)` - alias for `eachWithKey`
 - `get(key)` - returns Option
 - `getWithDefault(key, defaultValue)`
@@ -38,6 +39,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `index(value)` - returns `true` if `value` exists in Dict
 - `inspect()`
 - `keys()`
+- `last()` - returns value of the last key in insertion order
 - `map(fn)`
 - `mapEntries(fn)`
 - `mapKeys(fn)`
