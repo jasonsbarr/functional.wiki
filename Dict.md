@@ -6,8 +6,9 @@ Iterating over a `Dict`'s keys will always happen in insertion order, as per the
 
 ## Constructors
 
-- `Dict` - takes a sequence of keys and values and can be any type that can be iterated as `[key, value]`. This includes an array of pairs and a Map.
-- `Dict.of` - takes an object and converts it to a Dict.
+- `Dict(seq)` - takes a sequence of keys and values and can be any type that can be iterated as `[key, value]`. This includes an array of pairs and a Map.
+- `Dict.of(obj)` - takes an object and converts it to a Dict.
+- `Dict.empty()` - returns a Dict with no keys or values 
 
 ## Constructor Methods
 
