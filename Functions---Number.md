@@ -1,0 +1,1 @@
+A functional, curried interface to the JavaScript `Number` type, plus additional useful numeric functions.
