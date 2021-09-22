@@ -27,4 +27,6 @@ All instances have these regardless of whether they're a `Right` or `Left`.
 - `concat(other)`
 - `ap(other)` - applies a function that's been lifted into an `Either` to an argument also wrapped in an `Either`
 - `alt(other)` - returns either the first `Right` in a chain of `alt`s or the last `Left`
+- `bimap(leftFunc, rightFunc)`
+- `bichain(leftFunc, rightFunc)`
 - `toString()`
