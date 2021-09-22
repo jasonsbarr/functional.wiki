@@ -6,7 +6,7 @@ I like to think of it as a functional programming library that also takes seriou
 
 ## Types
 
-- Dict - immutable Dictionary type, meant for all values to be of the same type
+- [Dict](https://github.com/jasonsbarr/functional/wiki/Dict) - immutable Dictionary type, meant for all values to be of the same type
 - [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
 - [Either](https://github.com/jasonsbarr/functional/wiki/Either)
 - [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
