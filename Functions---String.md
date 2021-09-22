@@ -1,0 +1,1 @@
+A functional, curried interface to the JavaScript `String` type, plus other useful functions.
