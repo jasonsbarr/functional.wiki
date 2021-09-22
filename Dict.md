@@ -2,7 +2,7 @@
 
 Iterating over a `Dict`'s keys will always happen in insertion order, as per the ES2015 spec for objects.
 
-Dicts are iterable, so you can use them with a `for...of` loop.
+`Dict`s are iterable, so you can use them with a `for...of` loop.
 
 ## Constructors
 
