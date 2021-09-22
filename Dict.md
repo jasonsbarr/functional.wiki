@@ -22,7 +22,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `any(search)` - `search` can be a function, a RegExp, or any value (including an object)
 - `append(item)` - `item` can be a single-item object or Map, or an array pair [key, value]
 - `chain(fn)` - combines `flatten` and `map`
-- `clear()`
+- `clear()` - returns a Dict with all the same keys, all values set to `undefined`
 - `compact()` - removes items with a `null` or `undefined` value
 - `concat(other)`
 - `clone()` - creates a deep clone, including the prototype
@@ -31,6 +31,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `delete(key)`
 - `each(fn)`
 - `eachWithKey(fn)`
+- `empty()` - alias for `clear`
 - `entries()`
 - `equals(other)`
 - `exclude(pred)` - alias for `reject`
