@@ -63,6 +63,7 @@ Dicts are immutable. Any method that changes data returns a new Dict.
 - `merge(...others)`
 - `none(search)` - `search` can be a function, a RegExp, or any value (including an object); returns `true` if _no_ items satisfy `search`
 - `pluck(numItems)` - returns a Dict of the first `numItems` entries in the Dict, following insertion order
+- `prepend(item)` - `item` can be a single-entry object or Map, or an array pair `[key, value]`
 - `reduce(fn, initial)` - `fn` takes 3 parameters: the accumulator, the value of the current item, and the key of the current item
 - `reduceRight(fn, initial)` - `fn` takes same parameters as `reduce`
 - `reject(pred)`
