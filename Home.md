@@ -10,20 +10,14 @@ I like to think of it as a functional programming library that also takes seriou
 - Any
 - Assign
 - [Effect](https://github.com/jasonsbarr/functional/wiki/Effect)
-- [Either](https://github.com/jasonsbarr/functional/wiki/Either)
 - Endo
 - First
-- [Future](https://github.com/jasonsbarr/functional/wiki/Futures)
-- [Identity](https://github.com/jasonsbarr/functional/wiki/Identity)
 - Last
 - Max
 - Min
-- [Option](https://github.com/jasonsbarr/functional/wiki/Option)
 - Pair
 - Product
 - [Range](https://github.com/jasonsbarr/functional/wiki/Range)
-- [Record](https://github.com/jasonsbarr/functional/wiki/Records)
-- [Result](https://github.com/jasonsbarr/functional/wiki/Result)
 - Sum
 
 ### Collections
